@@ -1,0 +1,19 @@
+# 本書の基本依存（第0章・README 参照）
+transformers>=4.40
+datasets>=2.18
+accelerate>=0.28
+huggingface_hub>=0.22
+torch
+sentencepiece
+protobuf
+
+# 第7章以降
+peft>=0.11
+
+# 第9章以降
+gradio>=4.0
+
+# 任意（第4章 8bit / 第6章 W&B など）
+# bitsandbytes
+# wandb
+# psutil

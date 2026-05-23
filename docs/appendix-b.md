@@ -1,0 +1,166 @@
+# 付録B　よく使う CLI コマンド一覧
+
+> `huggingface-cli` / `git` / 本書 `scripts/` の実行例。
+
+---
+
+**霊夢**  
+コマンド、毎回忘れるのだ…
+
+**魔理沙**  
+付録B にまとめた。コピペして、自分の `your-username` だけ置き換えろZE。
+
+---
+
+## B.1 Hugging Face Hub CLI
+
+インストール・ログイン:
+
+```bash
+pip install -U "huggingface_hub[cli]"
+huggingface-cli whoami
+huggingface-cli login
+huggingface-cli logout
+```
+
+モデル・データセットのダウンロード:
+
+```bash
+# モデル全体をキャッシュ
+huggingface-cli download distilbert-base-uncased-finetuned-sst-2-english
+
+# 特定ファイルだけ
+huggingface-cli download meta-llama/Llama-2-7b-hf config.json --include "*.json"
+
+# ローカル dir に展開
+huggingface-cli download distilbert-base-uncased-finetuned-sst-2-english --local-dir ./my-model
+```
+
+アップロード（第6章・第10章）:
+
+```bash
+# フォルダをモデル repo に
+huggingface-cli upload your-username/my-model ./log/ch06_output .
+
+# 単一ファイル
+huggingface-cli upload your-username/my-model ./log/ch10_lora_adapter/adapter/adapter_config.json
+```
+
+キャッシュ:
+
+```bash
+huggingface-cli scan-cache
+huggingface-cli delete-cache
+```
+
+---
+
+## B.2 Git（Spaces 用・第9章）
+
+```bash
+git clone https://huggingface.co/spaces/your-username/your-space-name
+cd your-space-name
+
+# 初回のみ
+git config user.email "you@example.com"
+git config user.name "Your Name"
+
+git add app.py requirements.txt
+git commit -m "Update Gradio demo"
+git push
+```
+
+モデル repo の clone:
+
+```bash
+git clone https://huggingface.co/bert-base-uncased
+# 大きいモデルは Git LFS。README の手順に従う
+```
+
+---
+
+## B.3 Python スクリプト（章別・代表）
+
+| 章 | コマンド |
+|----|----------|
+| 0 | `python scripts/check_env.py` |
+| 1 | `python scripts/download_model.py --model-id MODEL` |
+| 1 | `python scripts/inspect_model.py --model-id MODEL` |
+| 2 | `python scripts/ch02_pipeline_sentiment.py` |
+| 3 | `python scripts/ch03_tokenizer_compare.py` |
+| 4 | `python scripts/ch04_forward.py` |
+| 5 | `python scripts/ch05_load_dataset.py` |
+| 6 | `python scripts/ch06_finetune.py --epochs 1` |
+| 7 | `python scripts/ch07_lora_train.py` |
+| 8 | `python scripts/ch08_benchmark.py` |
+| 9 | `python scripts/ch09_gradio_app.py` |
+| 10 | `python scripts/ch10_prepare_data.py && python scripts/ch10_lora_train.py` |
+
+ヘルプの見方（共通）:
+
+```bash
+python scripts/ch06_finetune.py --help
+```
+
+---
+
+## B.4 pip / パッケージ
+
+```bash
+pip install --upgrade pip
+pip install transformers datasets accelerate peft gradio
+pip freeze > requirements.txt
+pip install -r requirements.txt
+```
+
+Space 用 `requirements.txt` の例:
+
+```text
+transformers>=4.40
+torch
+datasets>=2.18
+accelerate>=0.28
+peft>=0.11
+gradio>=4.0
+sentencepiece
+protobuf
+```
+
+---
+
+## B.5 ログ・デバッグ
+
+```bash
+# 実行ログを保存（第0章）
+python scripts/check_env.py 2>&1 | tee log/env_check.txt
+
+# 詳細ログ（transformers）
+export TRANSFORMERS_VERBOSITY=debug
+python scripts/ch02_pipeline_sentiment.py
+```
+
+---
+
+## B.6 環境変数クイックリファレンス
+
+| 変数 | 用途 |
+|------|------|
+| `HF_TOKEN` | CLI / Hub 認証 |
+| `HF_HOME` | キャッシュルート |
+| `TRANSFORMERS_CACHE` | モデルキャッシュ |
+| `HF_HUB_OFFLINE` | `1` でオフラインのみ |
+| `CUDA_VISIBLE_DEVICES` | 使う GPU 番号（例 `0`） |
+| `WANDB_API_KEY` | W&B 連携（第6章・任意） |
+
+```bash
+export CUDA_VISIBLE_DEVICES=0
+export HF_HOME="$HOME/hf-cache"
+```
+
+---
+
+## 霊夢のメモ帳（付録B）
+
+1. **読む取り** は `huggingface-cli download`、**書く** は `login` + `upload`。  
+2. Space は **git push** が基本。  
+3. わからなくなったら `python scripts/xxx.py --help`。

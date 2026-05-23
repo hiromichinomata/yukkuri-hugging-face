@@ -1,0 +1,7 @@
+text,label
+"This tutorial is clear and fun.",positive
+"I got lost in the first section.",negative
+"The examples run on my laptop without GPU.",positive
+"Too many errors on Windows.",negative
+"Reimu and Marisa make HF less scary.",positive
+"I still do not know what logits are.",negative

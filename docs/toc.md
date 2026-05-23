@@ -148,12 +148,12 @@
 
 ## 付録
 
-- 付録A　環境構築チートシート（venv、CUDA、Colab、kaggle）
-- 付録B　よく使う CLI コマンド一覧
-- 付録C　モデル選びのフローチャート
-- 付録D　トラブルシューティング集
-- 付録E　参考リンク（公式 docs、コース、コミュニティ）
-- 付録F　各章ハンズオンの完成コード索引
+- [付録A　環境構築チートシート](appendix-a.md)（venv、CUDA、Colab、kaggle）
+- [付録B　よく使う CLI コマンド一覧](appendix-b.md)
+- [付録C　モデル選びのフローチャート](appendix-c.md)
+- [付録D　トラブルシューティング集](appendix-d.md)
+- [付録E　参考リンク](appendix-e.md)（公式 docs、コース、コミュニティ）
+- [付録F　各章ハンズオンの完成コード索引](appendix-f.md)
 
 ---
 
