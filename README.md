@@ -6,7 +6,7 @@
 - 魔理沙 … ガイド（解説・コード提示）
 - 読者 … 各章のコードを **自分の環境で実行**
 
-**目次:** [docs/toc.md](docs/toc.md)  
+**目次:** [docs/00-toc.md](docs/00-toc.md)  
 **リポジトリ:** https://github.com/hiromichinomata/yukkuri-hugging-face
 
 ---
