@@ -6,7 +6,8 @@
 - 魔理沙 … ガイド（解説・コード提示）
 - 読者 … 各章のコードを **自分の環境で実行**
 
-**目次:** [docs/toc.md](docs/toc.md)
+**目次:** [docs/toc.md](docs/toc.md)  
+**リポジトリ:** https://github.com/hiromichinomata/yukkuri-hugging-face
 
 ---
 
@@ -26,25 +27,24 @@
 ## クイックスタート
 
 ```bash
-git clone https://github.com/your-org/yukkuri-hugging-face.git
+git clone https://github.com/hiromichinomata/yukkuri-hugging-face.git
 cd yukkuri-hugging-face
 
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
 
 pip install --upgrade pip
-pip install \
-  "transformers>=4.40" \
-  "datasets>=2.18" \
-  "accelerate>=0.28" \
-  "huggingface_hub>=0.22" \
-  "torch" \
-  "sentencepiece" \
-  "protobuf" \
-  "peft>=0.11" \
-  "gradio>=4.0"
+pip install -r requirements.txt
+
+cp .env.example .env   # HF_TOKEN 等を編集（.env は git 管理外）
 
 python scripts/check_env.py
+```
+
+SSH で clone する場合:
+
+```bash
+git clone git@github.com:hiromichinomata/yukkuri-hugging-face.git
 ```
 
 第0章から順に読む場合は [docs/00.md](docs/00.md) を開いてください。すぐ動かすだけなら:
@@ -95,7 +95,9 @@ yukkuri-hugging-face/
 ├── docs/              # 本書 Markdown（00.md 〜 10.md、付録）
 ├── scripts/           # ハンズオン用 Python スクリプト
 │   └── data/          # サンプル CSV / JSONL
-├── log/               # 実行ログ・学習出力（git 管理外推奨）
+├── log/               # 実行ログ・学習出力（.gitignore で除外）
+├── .env.example       # 環境変数テンプレ（コピーして .env を作成）
+├── requirements.txt
 ├── .cursor/skills/    # 章執筆用 Cursor Skill
 └── README.md
 ```
@@ -137,7 +139,7 @@ python scripts/ch10_gradio_app.py
 
 ## ライセンス・注意
 
-- 本リポジトリの文書・サンプルコードのライセンスはリポジトリの `LICENSE` に従います（未設定の場合は利用前に管理者に確認してください）。
+- 本リポジトリの文書・サンプルコードは **proprietary（All Rights Reserved）** です。無断複製・再配布・商用利用は禁止します。利用条件の詳細はリポジトリ管理者にお問い合わせください。
 - Hub から利用する **各モデル・データセット** には個別のライセンスがあります。利用前に Model Card を必ず確認してください。
 - 第10章の台本データは **学習用デモ** です。キャラクター・実況の商用利用には権利者の許諾が必要になる場合があります。
 
