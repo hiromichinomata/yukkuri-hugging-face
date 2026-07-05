@@ -59,21 +59,21 @@ python scripts/check_env.py
 ## A.2 Common venv operations
 
 ```bash
-# 有効化
+# Activate
 source .venv/bin/activate
 
-# どの python か
+# Which python
 which python
 
-# パッケージ一覧
+# List packages
 pip list | grep -E "transformers|torch|datasets"
 
-# venv 削除して作り直し（壊れたとき）
+# Delete and recreate venv (when broken)
 deactivate
 rm -rf .venv
 python3 -m venv .venv && source .venv/bin/activate
 pip install --upgrade pip
-# ↑ A.1 の pip install を再実行
+# Re-run the pip install from A.1
 ```
 
 What to put in `.gitignore` (Chapter 0):
@@ -120,16 +120,16 @@ if torch.cuda.is_available():
 ## A.4 Cache and environment variables
 
 ```bash
-# キャッシュ場所のデフォルト
+# Default cache location
 ls ~/.cache/huggingface/
 
-# 別ドライブに逃がす（bash）
+# Move cache to another drive (bash)
 export HF_HOME="/path/to/large-disk/huggingface"
 export TRANSFORMERS_CACHE="$HF_HOME/hub"
 ```
 
 ```python
-# オフライン（DL 済みのみ）
+# Offline only (already downloaded)
 import os
 os.environ["HF_HUB_OFFLINE"] = "1"
 ```
@@ -190,8 +190,8 @@ sys.path.append("/kaggle/working/yukkuri-hugging-face")
 ```bash
 pip install -U "huggingface_hub[cli]"
 huggingface-cli login
-# または
-export HF_TOKEN="hf_xxxxxxxx"   # .env に書いて git しない
+# or
+export HF_TOKEN="hf_xxxxxxxx"   # put in .env; do not commit
 ```
 
 Pushing requires a token with **write** permission.

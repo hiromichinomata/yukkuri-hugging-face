@@ -79,7 +79,7 @@ torch.cuda.empty_cache()
 Representative example from Chapter 2:
 
 ```python
-# 明示的にモデル指定
+# Specify model explicitly
 from transformers import pipeline
 clf = pipeline("sentiment-analysis", model="distilbert-base-uncased-finetuned-sst-2-english")
 ```

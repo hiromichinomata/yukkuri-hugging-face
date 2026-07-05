@@ -26,23 +26,23 @@ huggingface-cli logout
 Download models and datasets:
 
 ```bash
-# モデル全体をキャッシュ
+# Cache entire model
 huggingface-cli download distilbert-base-uncased-finetuned-sst-2-english
 
-# 特定ファイルだけ
+# Specific files only
 huggingface-cli download meta-llama/Llama-2-7b-hf config.json --include "*.json"
 
-# ローカル dir に展開
+# Expand into a local directory
 huggingface-cli download distilbert-base-uncased-finetuned-sst-2-english --local-dir ./my-model
 ```
 
 Upload (Chapters 6 and 10):
 
 ```bash
-# フォルダをモデル repo に
+# Upload folder to model repo
 huggingface-cli upload your-username/my-model ./log/ch06_output .
 
-# 単一ファイル
+# Single file
 huggingface-cli upload your-username/my-model ./log/ch10_lora_adapter/adapter/adapter_config.json
 ```
 
@@ -61,7 +61,7 @@ huggingface-cli delete-cache
 git clone https://huggingface.co/spaces/your-username/your-space-name
 cd your-space-name
 
-# 初回のみ
+# First time only
 git config user.email "you@example.com"
 git config user.name "Your Name"
 
@@ -74,7 +74,7 @@ Clone a model repo:
 
 ```bash
 git clone https://huggingface.co/bert-base-uncased
-# 大きいモデルは Git LFS。README の手順に従う
+# Large models use Git LFS; follow the README
 ```
 
 ---
@@ -131,10 +131,10 @@ protobuf
 ## B.5 Logs and debugging
 
 ```bash
-# 実行ログを保存（第0章）
+# Save run log (Ch. 0)
 python scripts/check_env.py 2>&1 | tee log/env_check.txt
 
-# 詳細ログ（transformers）
+# Verbose logging (transformers)
 export TRANSFORMERS_VERBOSITY=debug
 python scripts/ch02_pipeline_sentiment.py
 ```

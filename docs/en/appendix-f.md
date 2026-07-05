@@ -92,7 +92,7 @@ python scripts/ch03_tokenizer_custom_vocab.py
 ```bash
 python scripts/ch04_forward.py
 python scripts/ch04_generate.py --temperature 0.8 --top-p 0.9
-python scripts/ch04_quantize.py   # 任意
+python scripts/ch04_quantize.py   # optional
 ```
 
 ---
@@ -125,7 +125,7 @@ python scripts/ch05_csv_to_dataset.py --csv scripts/data/ch05_sample_reviews.csv
 ```bash
 python scripts/ch06_finetune.py --max-train 800 --max-eval 200 --epochs 1
 python scripts/ch06_push_hub.py --help
-# push 前: huggingface-cli login
+# Before push: huggingface-cli login
 ```
 
 ---
@@ -193,7 +193,7 @@ python scripts/ch09_gradio_app.py --port 7860 --share
 python scripts/ch10_prepare_data.py
 python scripts/ch10_lora_train.py --smoke --epochs 1
 python scripts/ch10_lora_train.py --epochs 5
-python scripts/ch10_generate.py --situation "ボス撃破直後"
+python scripts/ch10_generate.py --situation "After boss defeat"
 python scripts/ch10_gradio_app.py --port 7861
 python scripts/ch10_eval_samples.py
 ```

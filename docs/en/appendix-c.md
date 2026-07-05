@@ -15,34 +15,34 @@ Prune by task, language, and GPU, ZE. Follow the flow below and you'll usually l
 ## C.1 Overall flow (text version)
 
 ```
-スタート: やりたいことは？
+Start: What do you want to do?
 │
-├─ テキスト分類・感情分析 ──→  Encoder 系（BERT / DistilBERT）
+├─ Text classification / sentiment → Encoder family (BERT / DistilBERT)
 │                              pipeline("sentiment-analysis")
 │
-├─ 翻訳・要約・QA ──────────→  タスク特化 or 多言語 Seq2Seq
-│                              pipeline("translation") 等
+├─ Translation / summarization / QA → Task-specific or multilingual Seq2Seq
+│                              pipeline("translation"), etc.
 │
-├─ 画像分類・検出 ──────────→  ViT / DETR 等（第2章 Vision）
+├─ Image classification / detection → ViT / DETR, etc. (Ch. 2 Vision)
 │
-├─ 音声文字起こし ──────────→  Whisper 系
+├─ Speech-to-text → Whisper family
 │
-└─ 文章生成・チャット ──────→  Causal LM（GPT-2 / LLaMA 系）
-                               日本語なら rinna 等
+└─ Text generation / chat → Causal LM (GPT-2 / LLaMA family)
+                               For Japanese, rinna, etc.
 
-        ↓ モデル候補が複数
+        ↓ Multiple model candidates
 
-    言語は？ ─ 日本語必須 → 日本語学習モデルを優先
+    Language? — Japanese required → prefer Japanese-trained models
         │
-    GPU メモリは？ ─ 小さい → Distil 系 / LoRA / 8bit
+    GPU memory? — tight → Distil family / LoRA / 8bit
         │
-    ライセンス OK？ ─ NG → 別モデル（第1章・1.4）
+    License OK? — No → pick another model (Ch. 1, 1.4)
         │
-    Model Card で限界・学習データを確認
+    Check limits and training data in the Model Card
         │
-    小さく試す → pipeline または ch02 スクリプト
+    Try small → pipeline or ch02 scripts
         │
-    足りなければ FT（第6章） or LoRA（第7章）
+    If not enough → FT (Ch. 6) or LoRA (Ch. 7)
 ```
 
 ---
@@ -51,20 +51,20 @@ Prune by task, language, and GPU, ZE. Follow the flow below and you'll usually l
 
 ```mermaid
 flowchart TD
-    A[やりたいタスクは？] --> B{生成が必要？}
+    A[What task?] --> B{Need generation?}
     B -->|No| C[Encoder: BERT / DistilBERT]
-    B -->|Yes| D[Causal LM: GPT / LLaMA 系]
-    C --> E{日本語？}
+    B -->|Yes| D[Causal LM: GPT / LLaMA family]
+    C --> E{Japanese?}
     D --> E
-    E -->|Yes| F[日本語モデルを Hub で検索]
-    E -->|No| G[英語ベースで試す]
-    F --> H{VRAM 十分？}
+    E -->|Yes| F[Search Japanese models on the Hub]
+    E -->|No| G[Try English-base models]
+    F --> H{Enough VRAM?}
     G --> H
-    H -->|No| I[LoRA / 小モデル / Colab]
-    H -->|Yes| J[Full FT も可]
-    I --> K[Model Card・ライセンス確認]
+    H -->|No| I[LoRA / small model / Colab]
+    H -->|Yes| J[Full FT is also OK]
+    I --> K[Check Model Card and license]
     J --> K
-    K --> L[pipeline で試走]
+    K --> L[Smoke test with pipeline]
 ```
 
 ---
