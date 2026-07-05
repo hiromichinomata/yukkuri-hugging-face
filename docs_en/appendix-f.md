@@ -254,17 +254,17 @@ scripts/
 
 | Main text | Appendix |
 |-----------|----------|
-| `docs/en/00.md` | Appendix A |
-| `docs/en/01.md` | Appendix B, F.2 |
-| `docs/en/02.md` | Appendix D, F.3 |
-| `docs/en/03.md` | F.4 |
-| `docs/en/04.md` | Appendix C, F.5 |
-| `docs/en/05.md` | F.6 |
-| `docs/en/06.md` | F.7 |
-| `docs/en/07.md` | F.8 |
-| `docs/en/08.md` | F.9 |
-| `docs/en/09.md` | F.10 |
-| `docs/en/10.md` | F.11 |
+| `docs_en/00.md` | Appendix A |
+| `docs_en/01.md` | Appendix B, F.2 |
+| `docs_en/02.md` | Appendix D, F.3 |
+| `docs_en/03.md` | F.4 |
+| `docs_en/04.md` | Appendix C, F.5 |
+| `docs_en/05.md` | F.6 |
+| `docs_en/06.md` | F.7 |
+| `docs_en/07.md` | F.8 |
+| `docs_en/08.md` | F.9 |
+| `docs_en/09.md` | F.10 |
+| `docs_en/10.md` | F.11 |
 
 ---
 
@@ -278,10 +278,10 @@ scripts/
 
 ## Marisa's One More Thing
 
-Jump to the main text with **`rg "Hands-on" docs/en/`**, ZE.
+Jump to the main text with **`rg "Hands-on" docs_en/`**, ZE.
 
 ```bash
-rg "Hands-on" docs/en/
+rg "Hands-on" docs_en/
 ls scripts/ch*.py scripts/*.py
 ```
 

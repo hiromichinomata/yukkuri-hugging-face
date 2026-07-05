@@ -1,6 +1,6 @@
 # Appendix A: Environment Setup Cheat Sheet
 
-> Chapter 0 summary + copy-paste commands. If stuck, return to the main text at `docs/en/00.md`.
+> Chapter 0 summary + copy-paste commands. If stuck, return to the main text at `docs_en/00.md`.
 
 ---
 

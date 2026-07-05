@@ -6,8 +6,8 @@
 - 魔理沙 … ガイド（解説・コード提示）
 - 読者 … 各章のコードを **自分の環境で実行**
 
-**目次 (日本語):** [docs/ja/00-toc.md](docs/ja/00-toc.md)  
-**Table of Contents (English):** [docs/en/00-toc.md](docs/en/00-toc.md)  
+**目次 (日本語):** [docs/00-toc.md](docs/00-toc.md)  
+**Table of Contents (English):** [docs_en/00-toc.md](docs_en/00-toc.md)  
 **リポジトリ:** https://github.com/hiromichinomata/yukkuri-hugging-face
 
 ---
@@ -48,7 +48,7 @@ SSH で clone する場合:
 git clone git@github.com:hiromichinomata/yukkuri-hugging-face.git
 ```
 
-第0章から順に読む場合は [docs/ja/00.md](docs/ja/00.md) を開いてください。すぐ動かすだけなら:
+第0章から順に読む場合は [docs/00.md](docs/00.md) を開いてください。すぐ動かすだけなら:
 
 ```bash
 python scripts/ch02_pipeline_sentiment.py
@@ -60,34 +60,34 @@ python scripts/ch02_pipeline_sentiment.py
 
 ## ドキュメント
 
-日本語版は `docs/ja/`、英語版は `docs/en/` にあります（章構成・コードは同一）。
+日本語版は `docs/`、英語版は `docs_en/` にあります（章構成・コードは同一）。
 
 ### 本編（第0〜10章）
 
 | 章 | 日本語 | English | テーマ |
 |----|--------|---------|--------|
-| 0 | [docs/ja/00.md](docs/ja/00.md) | [docs/en/00.md](docs/en/00.md) | はじめに・環境構築 |
-| 1 | [docs/ja/01.md](docs/ja/01.md) | [docs/en/01.md](docs/en/01.md) | Hugging Face Hub |
-| 2 | [docs/ja/02.md](docs/ja/02.md) | [docs/en/02.md](docs/en/02.md) | Pipeline |
-| 3 | [docs/ja/03.md](docs/ja/03.md) | [docs/en/03.md](docs/en/03.md) | Tokenizer |
-| 4 | [docs/ja/04.md](docs/ja/04.md) | [docs/en/04.md](docs/en/04.md) | Model |
-| 5 | [docs/ja/05.md](docs/ja/05.md) | [docs/en/05.md](docs/en/05.md) | Datasets |
-| 6 | [docs/ja/06.md](docs/ja/06.md) | [docs/en/06.md](docs/en/06.md) | Trainer（ファインチューニング） |
-| 7 | [docs/ja/07.md](docs/ja/07.md) | [docs/en/07.md](docs/en/07.md) | PEFT / LoRA |
-| 8 | [docs/ja/08.md](docs/ja/08.md) | [docs/en/08.md](docs/en/08.md) | 推論の最適化 |
-| 9 | [docs/ja/09.md](docs/ja/09.md) | [docs/en/09.md](docs/en/09.md) | Gradio / Spaces |
-| 10 | [docs/ja/10.md](docs/ja/10.md) | [docs/en/10.md](docs/en/10.md) | 総合プロジェクト |
+| 0 | [docs/00.md](docs/00.md) | [docs_en/00.md](docs_en/00.md) | はじめに・環境構築 |
+| 1 | [docs/01.md](docs/01.md) | [docs_en/01.md](docs_en/01.md) | Hugging Face Hub |
+| 2 | [docs/02.md](docs/02.md) | [docs_en/02.md](docs_en/02.md) | Pipeline |
+| 3 | [docs/03.md](docs/03.md) | [docs_en/03.md](docs_en/03.md) | Tokenizer |
+| 4 | [docs/04.md](docs/04.md) | [docs_en/04.md](docs_en/04.md) | Model |
+| 5 | [docs/05.md](docs/05.md) | [docs_en/05.md](docs_en/05.md) | Datasets |
+| 6 | [docs/06.md](docs/06.md) | [docs_en/06.md](docs_en/06.md) | Trainer（ファインチューニング） |
+| 7 | [docs/07.md](docs/07.md) | [docs_en/07.md](docs_en/07.md) | PEFT / LoRA |
+| 8 | [docs/08.md](docs/08.md) | [docs_en/08.md](docs_en/08.md) | 推論の最適化 |
+| 9 | [docs/09.md](docs/09.md) | [docs_en/09.md](docs_en/09.md) | Gradio / Spaces |
+| 10 | [docs/10.md](docs/10.md) | [docs_en/10.md](docs_en/10.md) | 総合プロジェクト |
 
 ### 付録
 
 | 付録 | 日本語 | English |
 |------|--------|---------|
-| A 環境構築 | [docs/ja/appendix-a.md](docs/ja/appendix-a.md) | [docs/en/appendix-a.md](docs/en/appendix-a.md) |
-| B CLI 一覧 | [docs/ja/appendix-b.md](docs/ja/appendix-b.md) | [docs/en/appendix-b.md](docs/en/appendix-b.md) |
-| C モデル選び | [docs/ja/appendix-c.md](docs/ja/appendix-c.md) | [docs/en/appendix-c.md](docs/en/appendix-c.md) |
-| D トラブルシュート | [docs/ja/appendix-d.md](docs/ja/appendix-d.md) | [docs/en/appendix-d.md](docs/en/appendix-d.md) |
-| E 参考リンク | [docs/ja/appendix-e.md](docs/ja/appendix-e.md) | [docs/en/appendix-e.md](docs/en/appendix-e.md) |
-| F スクリプト索引 | [docs/ja/appendix-f.md](docs/ja/appendix-f.md) | [docs/en/appendix-f.md](docs/en/appendix-f.md) |
+| A 環境構築 | [docs/appendix-a.md](docs/appendix-a.md) | [docs_en/appendix-a.md](docs_en/appendix-a.md) |
+| B CLI 一覧 | [docs/appendix-b.md](docs/appendix-b.md) | [docs_en/appendix-b.md](docs_en/appendix-b.md) |
+| C モデル選び | [docs/appendix-c.md](docs/appendix-c.md) | [docs_en/appendix-c.md](docs_en/appendix-c.md) |
+| D トラブルシュート | [docs/appendix-d.md](docs/appendix-d.md) | [docs_en/appendix-d.md](docs_en/appendix-d.md) |
+| E 参考リンク | [docs/appendix-e.md](docs/appendix-e.md) | [docs_en/appendix-e.md](docs_en/appendix-e.md) |
+| F スクリプト索引 | [docs/appendix-f.md](docs/appendix-f.md) | [docs_en/appendix-f.md](docs_en/appendix-f.md) |
 
 ---
 
@@ -95,9 +95,8 @@ python scripts/ch02_pipeline_sentiment.py
 
 ```text
 yukkuri-hugging-face/
-├── docs/
-│   ├── ja/            # 本書 Markdown（日本語）
-│   └── en/            # 本書 Markdown（English）
+├── docs/              # 本書 Markdown（日本語）
+├── docs_en/           # 本書 Markdown（English）
 ├── scripts/           # ハンズオン用 Python スクリプト
 │   └── data/          # サンプル CSV / JSONL
 ├── log/               # 実行ログ・学習出力（.gitignore で除外）
@@ -107,7 +106,7 @@ yukkuri-hugging-face/
 └── README.md
 ```
 
-スクリプト一覧と章との対応は [docs/ja/appendix-f.md](docs/ja/appendix-f.md) を参照してください。
+スクリプト一覧と章との対応は [docs/appendix-f.md](docs/appendix-f.md) を参照してください。
 
 ---
 

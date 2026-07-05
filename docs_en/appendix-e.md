@@ -87,7 +87,7 @@ Tips when asking questions:
 |------|-------|
 | Company tech blogs | Japanese model case studies (rinna, etc.) |
 | Qiita / Zenn | Search for "Hugging Face", "LoRA" |
-| This book's repo | `docs/en/` main text + appendices |
+| This book's repo | `docs_en/` main text + appendices |
 
 Japanese model example (Chapter 10):
 

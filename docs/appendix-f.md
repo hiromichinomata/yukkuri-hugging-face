@@ -254,17 +254,17 @@ scripts/
 
 | 本編 | 付録 |
 |------|------|
-| `docs/ja/00.md` | 付録A |
-| `docs/ja/01.md` | 付録B, F.2 |
-| `docs/ja/02.md` | 付録D, F.3 |
-| `docs/ja/03.md` | F.4 |
-| `docs/ja/04.md` | 付録C, F.5 |
-| `docs/ja/05.md` | F.6 |
-| `docs/ja/06.md` | F.7 |
-| `docs/ja/07.md` | F.8 |
-| `docs/ja/08.md` | F.9 |
-| `docs/ja/09.md` | F.10 |
-| `docs/ja/10.md` | F.11 |
+| `docs/00.md` | 付録A |
+| `docs/01.md` | 付録B, F.2 |
+| `docs/02.md` | 付録D, F.3 |
+| `docs/03.md` | F.4 |
+| `docs/04.md` | 付録C, F.5 |
+| `docs/05.md` | F.6 |
+| `docs/06.md` | F.7 |
+| `docs/07.md` | F.8 |
+| `docs/08.md` | F.9 |
+| `docs/09.md` | F.10 |
+| `docs/10.md` | F.11 |
 
 ---
 
@@ -278,10 +278,10 @@ scripts/
 
 ## 魔理沙の one more thing
 
-索引は **`rg "ハンズオン" docs/ja/`** で本編の説明に飛べるZE。
+索引は **`rg "ハンズオン" docs/`** で本編の説明に飛べるZE。
 
 ```bash
-rg "ハンズオン" docs/ja/
+rg "ハンズオン" docs/
 ls scripts/ch*.py scripts/*.py
 ```
 
