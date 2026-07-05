@@ -2,28 +2,28 @@
 name: write-yukkuri-chapter
 description: >-
   Writes Hugging Face hands-on book chapters in yukkuri Reimu/Marisa dialogue
-  for yukkuri-hugging-face. Use when the user asks to write or edit docs/NN.md,
+  for yukkuri-hugging-face. Use when the user asks to write or edit docs/ja/NN.md,
   章を執筆, chapter content, ハンズオン, or yukkuri 霊夢/魔理沙 format in this repo.
 ---
 
 # ゆっくり HF 章執筆
 
-`docs/00-toc.md` の目次に沿い、`docs/00.md` と同じ文体・密度で章 Markdown を書く。
+`docs/ja/00-toc.md` の目次に沿い、`docs/ja/00.md` と同じ文体・密度で章 Markdown を書く。
 
 ## 執筆前チェック
 
-1. `docs/00-toc.md` で対象章の節・ハンズオン一覧を確認
-2. `docs/00.md` を文体の参照元として読む
-3. 直前章（例: 第2章なら `docs/01.md`）の末尾「次章へ」を確認し、接続を揃える
+1. `docs/ja/00-toc.md` で対象章の節・ハンズオン一覧を確認
+2. `docs/ja/00.md` を文体の参照元として読む
+3. 直前章（例: 第2章なら `docs/ja/01.md`）の末尾「次章へ」を確認し、接続を揃える
 4. 章内で参照する `scripts/` ファイルが未作成なら、章執筆と同時に作る
 
 ## ファイル規約
 
 | 項目 | 規則 |
 |------|------|
-| 章ファイル | `docs/NN.md`（`00`〜`10`、付録は別途） |
+| 章ファイル | `docs/ja/NN.md`（`00`〜`10`、付録は別途） |
 | スクリプト | `scripts/`（章番号や用途がわかる名前） |
-| 目次 | `docs/00-toc.md` を正とする。章だけ先走りしない |
+| 目次 | `docs/ja/00-toc.md` を正とする。章だけ先走りしない |
 | 言語 | 本文は日本語。識別子・CLI・コードは英語のまま |
 
 ## 登場人物とセリフ比率
@@ -141,7 +141,7 @@ OK: 第N章の環境チェック完了
 
 ```
 1. 00-toc.md の当該章を読む
-2. docs/NN.md を新規作成 or 追記
+2. docs/ja/NN.md を新規作成 or 追記
 3. 節ごとに: 霊夢の問い → 魔理沙の説明 → コード → 霊夢のリアクション
 4. ハンズオン節を挿入
 5. 章末4ブロック（メモ帳 / one more thing / 次章へ）
@@ -151,7 +151,7 @@ OK: 第N章の環境チェック完了
 
 ## やってはいけないこと
 
-- `docs/00-toc.md` にない大きな章立て変更を黙って入れない
+- `docs/ja/00-toc.md` にない大きな章立て変更を黙って入れない
 - 霊夢と魔理沙以外のキャラを増やさない
 - コードなしの長文説明だけの節にしない
 - 第0章で確定した役割比率（魔理沙主導）を崩さない
@@ -162,5 +162,5 @@ OK: 第N章の環境チェック完了
 | ファイル | 用途 |
 |----------|------|
 | [template.md](template.md) | 章の空テンプレート |
-| `docs/00.md` | 完成例（文体・密度の基準） |
-| `docs/00-toc.md` | 節タイトルとハンズオン一覧 |
+| `docs/ja/00.md` | 完成例（文体・密度の基準） |
+| `docs/ja/00-toc.md` | 節タイトルとハンズオン一覧 |

@@ -6,7 +6,7 @@ from __future__ import annotations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCS = ROOT / "docs"
+DOCS = ROOT / "docs" / "ja"
 SCRIPTS = ROOT / "scripts"
 
 CHAPTER_FILES: dict[str, list[str]] = {
